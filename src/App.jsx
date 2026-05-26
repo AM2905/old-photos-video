@@ -7,7 +7,7 @@ function App() {
   return (
     <>
       <div className="app">
-      hello!
+      arbel was here!
       <img src="./vite.svg" alt="vite" />
 
       </div>
